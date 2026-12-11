@@ -1,0 +1,3 @@
+title: Episode 1: AI cracks at the new internet locks, Anthropic's pause, and the startup tape
+summary: Week of Dec 7, 2026. Anthropic's lattice cryptography papers, technically and commercially. Then pretraining versus post-training, run rates and net dollar retention, and open weights with mixture of experts.
+date: 2026-12-07T23:00:00Z

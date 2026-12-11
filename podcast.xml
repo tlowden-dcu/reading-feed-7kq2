@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>The Weekly Weights</title>
+<link>https://tlowden-dcu.github.io/reading-feed-7kq2/</link>
+<atom:link href="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast.xml" rel="self" type="application/rss+xml"/>
+<description>A private weekly AI briefing for the morning commute: what happened, the idea underneath it, and what it means commercially.</description>
+<language>en-us</language>
+<lastBuildDate>Fri, 11 Dec 2026 15:55:42 +0000</lastBuildDate>
+<itunes:author>Claude for Tom</itunes:author>
+<itunes:image href="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/cover.png"/>
+<itunes:category text="Technology"/>
+<itunes:explicit>false</itunes:explicit>
+<itunes:type>episodic</itunes:type>
+<itunes:block>Yes</itunes:block>
+<podcast:locked>yes</podcast:locked>
+<item>
+<title>Episode 1: AI cracks at the new internet locks, Anthropic&#x27;s pause, and the startup tape</title>
+<description>Week of Dec 7, 2026. Anthropic&#x27;s lattice cryptography papers, technically and commercially. Then pretraining versus post-training, run rates and net dollar retention, and open weights with mixture of experts.</description>
+<itunes:summary>Week of Dec 7, 2026. Anthropic&#x27;s lattice cryptography papers, technically and commercially. Then pretraining versus post-training, run rates and net dollar retention, and open weights with mixture of experts.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-07-ep1</guid>
+<pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-07-ep1.mp3" length="10224997" type="audio/mpeg"/>
+<itunes:duration>00:21:18</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+</channel>
+</rss>

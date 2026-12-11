@@ -5,3 +5,12 @@ OPDS feed for an XTEINK X4 Pro. The feed URL is `https://tlowden-dcu.github.io/r
 - `editions/<date>/*.md` + `meta.txt`: one folder per weekly edition, files become chapters in name order.
 - `books/*.epub`: other DRM-free / public-domain books. Don't put purchased books here: the site is public.
 - Build: `python3 scripts/build_feed.py . https://tlowden-dcu.github.io/reading-feed-7kq2` (needs pandoc), then commit `epub/` and `opds.xml`.
+
+## Podcast feed
+
+RSS for Pocket Casts (or any podcast app): `https://tlowden-dcu.github.io/reading-feed-7kq2/podcast.xml`.
+
+- `podcast/episodes/<slug>/script.md`: the spoken text. `# ` headings are section breaks, not read aloud. Lines in `_..._` are skipped.
+- `podcast/episodes/<slug>/meta.txt`: `title:`, `summary:`, `date:` (ISO 8601 UTC), optional `voice:` (Kokoro voice, default `af_heart`).
+- Build: `pip install kokoro-onnx soundfile pillow` then `python3 scripts/build_podcast.py . https://tlowden-dcu.github.io/reading-feed-7kq2` (needs ffmpeg; first run downloads ~350 MB of Kokoro model files from GitHub). About 6 minutes of CPU per 20-minute episode. Then commit `podcast/` and `podcast.xml`.
+- Only the newest 24 episodes keep audio; older MP3s are pruned to keep the site small.
