@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/">
+<id>urn:uuid:6155d582-9d37-51da-813c-d9ae0e8a9da6</id>
+<title>Tom's reading feed</title>
+<updated>2026-12-11T14:37:53Z</updated>
+<link rel="self" href="https://tlowden-dcu.github.io/reading-feed-7kq2/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://tlowden-dcu.github.io/reading-feed-7kq2/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>The Weekly Weights: Welcome edition</title>
+<id>urn:uuid:591af06f-0840-50f5-8a62-6959296ba280</id>
+<updated>2026-12-11T14:37:53Z</updated>
+<summary>A test edition to check the feed works on the X4 Pro.</summary>
+<link rel="http://opds-spec.org/acquisition" href="https://tlowden-dcu.github.io/reading-feed-7kq2/epub/2026-12-11-welcome.epub" type="application/epub+zip"/>
+</entry>
+</feed>
