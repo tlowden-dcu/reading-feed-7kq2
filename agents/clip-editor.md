@@ -42,6 +42,10 @@ Spoken text in paragraphs, with [step] lines.
 
 Then run `python3 scripts/build_clips.py . https://tlowden-dcu.github.io/reading-feed-7kq2`. It narrates with the podcast's voice, draws the visual's title and diagram, word-by-word captions and a progress bar, writes the MP4s and refreshes `clips/index.html`. Check each clip's length in the output: rewrite any that run over 60 seconds.
 
+## Continuity
+
+- Follow the brief's Continuity section. A clip stands alone, so a refresher concept still gets its one-sentence reminder; skip the dated callback. Known concepts need no definition.
+
 ## Feedback log
 
 - (empty)
