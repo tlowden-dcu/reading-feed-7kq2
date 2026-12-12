@@ -1,6 +1,4 @@
-title: How an AI model gets made
-tag: AI concept in 60 seconds
-diagram: Pretraining: guess the next word, trillions of times | Weights: the raw brain | Post-training: manners and safety
+visual: pretraining-vs-post-training
 post: Anthropic paused its next training run. To see why that matters, you need the two stages every AI model goes through. #AI #LLM #AIsafety #techexplained
 ---
 Anthropic just paused training its next model. To see why that's a big deal, you need to know how a model gets made. Two stages.

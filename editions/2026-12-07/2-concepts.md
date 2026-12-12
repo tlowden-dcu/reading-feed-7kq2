@@ -12,6 +12,8 @@ Four ideas from this week, each tied to a story.
 
 **What Anthropic found.** Its attack gets faster as each repeating piece gets bigger. ML-KEM keeps the pieces a fixed size and stacks more of them. So at real key sizes, the attack is far slower than existing ones. A panel of 21 cryptographers put breaking the smallest real version at more than 2^1000 quantum operations. Anthropic tried to make a real attack and failed.
 
+[visual: faster-at-what-size]
+
 **The idea to keep.** "Asymptotically faster" means faster once the problem is enormous. It says nothing about real-world sizes. Many scary papers win at infinity and lose at reality. Always ask: faster at what size?
 
 Two extras: the other three papers raised confidence in plain unstructured lattices (FrodoKEM). And the proofs were machine-checked in Lean, so a computer verified every step. That matters when the author is an AI.
@@ -22,11 +24,15 @@ Two extras: the other three papers raised confidence in plain unstructured latti
 
 **Post-training** teaches the raw model to be useful and safe: examples of good answers, rewards for solving problems correctly (reinforcement learning), training to refuse dangerous requests. This is where personality and manners come from.
 
+[visual: pretraining-vs-post-training]
+
 **Why a pause matters.** Starting a run commits you to creating more capable weights. Stolen weights give a thief the raw ability without your safety layer. And if the model is more capable than expected, you want tests and controls ready before it exists. It's a lab saying: we won't grow the next batch until the containment room is finished.
 
 ## 3. Run rate, net dollar retention, gross margin
 
 **Run rate** = the latest month times twelve. $100M last month is a $1.2B run rate. It's a snapshot, stretched, not money in the bank.
+
+[visual: run-rate]
 
 Fine for steady subscriptions. But much AI revenue is usage-based: per token, per task, per agent run. That's lumpy. A big customer can run a huge job one month and pull back the next. So AI run rates rise fast and stall fast, as OpenAI's flat month showed.
 
@@ -44,7 +50,11 @@ Fine for steady subscriptions. But much AI revenue is usage-based: per token, pe
 
 **Not open source.** Open source would include the recipe: training code and data. Amazon hasn't released those, and the license has strings. You get the finished cake and permission to frost it, not the recipe, and not the right to open a big competing bakery.
 
+[visual: open-weights-vs-open-source]
+
 **Mixture of experts.** Picture a hospital with 256 specialists. Triage sends each patient to the 8 most relevant, plus one general practitioner who sees everyone. The other 248 do nothing. Ergo works the same way: for each word, a router picks 8 of 256 expert sections plus one shared section. Only about 55B parameters work on each word, around 5% of the total. You get a huge model's knowledge at a much smaller model's running cost.
+
+[visual: mixture-of-experts]
 
 ## How they connect
 

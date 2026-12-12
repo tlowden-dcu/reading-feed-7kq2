@@ -2,5 +2,5 @@
  "title": "Why a trillion-parameter model is cheap",
  "post": "Amazon just released a 1.1 trillion parameter open model that's cheap to run. The trick is called mixture of experts. #AI #MoE #opensource #techexplained",
  "seconds": 38.2,
- "bytes": 1695539
+ "bytes": 1680706
 }

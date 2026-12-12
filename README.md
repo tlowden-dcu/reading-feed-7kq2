@@ -19,6 +19,13 @@ RSS for Pocket Casts (or any podcast app): `https://tlowden-dcu.github.io/readin
 
 Vertical 30 to 60 second videos, one per key concept, for TikTok-style sharing. Download page: `https://tlowden-dcu.github.io/reading-feed-7kq2/clips/`.
 
-- `clips/<date>/<n>-<slug>.md`: title, tag, diagram steps, suggested post caption, then the spoken text (format in `agents/clip-editor.md`).
+- `clips/<date>/<n>-<slug>.md`: which visual to use, suggested post caption, then the spoken text (format in `agents/clip-editor.md`).
 - Build: `python3 scripts/build_clips.py . https://tlowden-dcu.github.io/reading-feed-7kq2` (same Kokoro setup as the podcast; about 25 seconds of CPU per clip). Then commit `clips/`.
 - Only the newest 8 weeks keep their MP4s.
+
+## Visuals
+
+Diagrams shared by the clips and the reading edition.
+
+- `visuals/<date>/<slug>.md`: title, caption, and a `flow` or `compare` diagram (format in `scripts/visuals.py` and `agents/visuals.md`).
+- `python3 scripts/visuals.py .` writes black-and-white PNGs for the e-reader to `visuals/<date>/print/`. An edition line `[visual: <slug>]` embeds one. Clips draw the same spec in colour.

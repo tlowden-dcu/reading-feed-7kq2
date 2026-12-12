@@ -8,13 +8,12 @@ Layout (SITE = repo root):
   clips/index.html                    download page for the phone (output)
 
 Clip spec: header lines, a line '---', then the spoken text.
-  title:   Big on-screen title, under 40 characters.
-  tag:     Small label above the title, e.g. "Concept in 60 seconds".
-  diagram: 2 to 4 short steps separated by ' | ', drawn as boxes with arrows, top to bottom.
+  visual:  slug of the visuals role's spec, visuals/<same date>/<slug>.md. Its title, tag and
+           diagram (flow or compare, see scripts/visuals.py) are drawn in the clip.
   post:    Suggested caption for posting (with hashtags). Shown on the page, not in the video.
   voice:   optional Kokoro voice (default af_heart, same narrator as the podcast).
 Spoken text: paragraphs. A line that is exactly '[step]' reveals the next diagram box at that
-point (the first box shows from the start). With no markers, boxes appear evenly.
+point (the first box or row shows from the start). With no markers, they appear evenly.
 '{shown|spoken}' puts different text on screen and in the audio, e.g. '{ML-KEM|M-L Kem}'.
 
 Clips that already have a .json are skipped. Only the newest KEEP_WEEKS weeks keep their MP4s.
@@ -24,21 +23,12 @@ import argparse, html, json, pathlib, re, shutil, subprocess, sys, tempfile
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from build_podcast import kokoro, DEFAULT_VOICE, SHOW  # same TTS setup and narrator as the podcast
+import visuals  # the visuals role's shared diagrams
 
 W, H, FPS, SR = 1080, 1920, 30, 24000
 KEEP_WEEKS = 8
 NAVY, AMBER, WHITE, GREY, DIM = "#14213d", "#fca311", "#ffffff", "#e5e5e5", "#2b3a5c"
-FONT_DIR = pathlib.Path("/usr/share/fonts/opentype/inter")
-
-
-def font(weight, size):
-    from PIL import ImageFont
-    for p in (FONT_DIR / f"Inter-{weight}.otf", f"DejaVuSans{'-Bold' if weight != 'Regular' else ''}.ttf"):
-        try:
-            return ImageFont.truetype(str(p), size)
-        except OSError:
-            pass
-    return ImageFont.load_default()
+font = visuals.font
 
 
 def parse(path):
@@ -47,7 +37,9 @@ def parse(path):
     for line in head.splitlines():
         if ":" in line:
             k, v = line.split(":", 1); m[k.strip()] = v.strip()
-    m["steps"] = [s.strip() for s in m.get("diagram", "").split("|") if s.strip()]
+    vis = path.parent.parent.parent / "visuals" / path.parent.name / f"{m.get('visual', '')}.md"
+    if not vis.exists(): raise SystemExit(f"{path}: visual spec {vis} not found")
+    m["v"] = visuals.parse(vis)
     paras, cur = [], []
     for raw in body.splitlines():
         s = raw.strip()
@@ -115,49 +107,22 @@ def chunks(words, max_words=4, max_chars=22):
     return out
 
 
-def wrap(d, text, f, width):
-    lines, cur = [], ""
-    for w in text.split():
-        trial = (cur + " " + w).strip()
-        if d.textlength(trial, font=f) <= width or not cur: cur = trial
-        else: lines.append(cur); cur = w
-    if cur: lines.append(cur)
-    return lines
+wrap = visuals.wrap
 
 
-def base_frame(m, shown_steps):
+def base_frame(m, shown):
     from PIL import Image, ImageDraw
+    v = m["v"]
     im = Image.new("RGB", (W, H), NAVY)
     d = ImageDraw.Draw(im)
-    d.text((90, 150), (m.get("tag") or "Concept in 60 seconds").upper(), font=font("Bold", 38), fill=AMBER)
+    d.text((90, 150), (v.get("tag") or "AI concept in 60 seconds").upper(), font=font("Bold", 38), fill=AMBER)
     tf = font("ExtraBold", 92)
     y = 215
-    for line in wrap(d, m.get("title", ""), tf, W - 180)[:3]:
+    for line in wrap(d, v.get("title", ""), tf, W - 180)[:3]:
         d.text((90, y), line, font=tf, fill=WHITE); y += 108
-    # diagram
-    steps = m["steps"]
-    if steps:
-        bf = font("SemiBold", 44)
-        top, bottom = max(y + 50, 560), 1180
-        n = len(steps)
-        arrow = 56
-        box_h = min(150, (bottom - top - arrow * (n - 1)) // n)
-        by = top
-        for i, s in enumerate(steps):
-            on = i < shown_steps
-            fill, edge, ink = (DIM, AMBER, WHITE) if on else (NAVY, DIM, NAVY)
-            d.rounded_rectangle((90, by, W - 90, by + box_h), radius=28, fill=fill, outline=edge, width=5)
-            lines = wrap(d, s, bf, W - 260)[:2]
-            ty = by + (box_h - 54 * len(lines)) // 2
-            for ln in lines:
-                d.text((W // 2, ty), ln, font=bf, fill=ink, anchor="mt"); ty += 54
-            by += box_h
-            if i < n - 1:
-                col = AMBER if i + 1 < shown_steps else DIM
-                cx = W // 2
-                d.line((cx, by + 8, cx, by + arrow - 14), fill=col, width=7)
-                d.polygon([(cx - 18, by + arrow - 24), (cx + 18, by + arrow - 24), (cx, by + arrow - 4)], fill=col)
-                by += arrow
+    if v["items"]:
+        top = max(y + 50, 560)
+        visuals.draw(d, v, (90, top, W - 180, 1180 - top), theme="screen", shown=shown)
     d.text((90, 1690), SHOW, font=font("SemiBold", 34), fill=GREY)
     return im
 
@@ -190,7 +155,7 @@ def caption(im, words, idxs, active):
 
 def render(m, audio, words, step_times, total, out):
     import numpy as np, soundfile as sf
-    n = len(m["steps"])
+    n = m["v"]["items"]
     if n and not step_times:  # reveal evenly over the first 80%
         step_times = [total * 0.8 * i / n for i in range(1, n)]
     reveal = [0.0] + step_times[: max(0, n - 1)]
@@ -273,7 +238,7 @@ def main():
         print("rendering", name, file=sys.stderr)
         audio, words, steps, total = synthesize(k, m)
         render(m, audio, words, steps, total, mp4)
-        js.write_text(json.dumps({"title": m.get("title", spec.stem), "post": m.get("post", ""),
+        js.write_text(json.dumps({"title": m["v"].get("title", spec.stem), "post": m.get("post", ""),
                                   "seconds": round(total, 1), "bytes": mp4.stat().st_size}, indent=1))
         print("wrote", mp4, f"{total:.0f}s {mp4.stat().st_size/1e6:.1f} MB", file=sys.stderr)
     for old in weeks[KEEP_WEEKS:]:  # older weeks: scripts stay, videos go

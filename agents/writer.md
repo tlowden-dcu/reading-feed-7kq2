@@ -9,7 +9,8 @@ Reading in short sessions, wants to come away understanding the idea and able to
 ## Style
 
 - Short sections under plain headings. Scannable.
-- Bold lead-ins for key points are fine. No tables, no images, no wide code.
+- Bold lead-ins for key points are fine. No tables, no wide code, and no images except the visuals role's diagrams.
+- Diagrams: the visuals role's specs are in `visuals/<Sunday date>/`. Put a line `[visual: <slug>]` on its own, as its own paragraph, right after the paragraph that explains that idea. Use each diagram at most once, and only where the text explains the same thing. Don't make or change diagrams.
 - Exact numbers are fine here; the screen can show them.
 - Keep source names inline so the reader knows where facts came from (no long URLs in the body).
 - For papers: technical first, then commercial impact.

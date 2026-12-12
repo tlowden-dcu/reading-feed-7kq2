@@ -1,6 +1,4 @@
-title: "Faster" at what size?
-tag: AI concept in 60 seconds
-diagram: Headline: AI finds a faster attack | Faster only at enormous sizes | At real key sizes: far slower
+visual: faster-at-what-size
 post: An AI found a new attack on the encryption meant to replace today's internet locks. Your bank is fine. Here's the one question to ask about any "faster" headline. #AI #cryptography #postquantum #techexplained
 ---
 An AI just found a faster attack on the new encryption meant to protect your bank login. So why are cryptographers calm?

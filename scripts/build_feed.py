@@ -5,12 +5,14 @@ Layout of the site folder (SITE):
   editions/<slug>/*.md   one folder per weekly edition; files sorted by name become chapters.
                          The first file's first '# ' heading is ignored; set title in meta.txt
   editions/<slug>/meta.txt  'title: ...' and 'summary: ...' lines
+  A line '[visual: <name>]' in an edition embeds visuals/<slug>/print/<name>.png (made by
+  scripts/visuals.py from the visuals role's spec; title and caption are drawn into it).
   books/*.epub           any other DRM-free book to offer on the feed
 Output: SITE/epub/<slug>.epub for each edition, and SITE/opds.xml (OPDS 1.2 acquisition feed).
 
 Usage: build_feed.py SITE BASE_URL
 """
-import datetime, html, pathlib, subprocess, sys, uuid
+import datetime, html, pathlib, re, subprocess, sys, tempfile, uuid
 
 site, base = pathlib.Path(sys.argv[1]), sys.argv[2].rstrip("/")
 now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -18,8 +20,10 @@ now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"
 entries = []
 
 def meta(d):
+    return meta_file(d / "meta.txt")
+
+def meta_file(f):
     m = {}
-    f = d / "meta.txt"
     if f.exists():
         for line in f.read_text().splitlines():
             if ":" in line:
@@ -36,6 +40,19 @@ for d in sorted((site / "editions").glob("*"), reverse=True):
     if not chapters: continue
     m = meta(d); title = m.get("title", d.name)
     out = site / "epub" / f"{d.name}.epub"
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    def figure(mt):
+        name = mt.group(1).strip()
+        png = (site / "visuals" / d.name / "print" / f"{name}.png").resolve()
+        if not png.exists():
+            print(f"warning: {d.name}: missing visual {name}", file=sys.stderr); return ""
+        return f"![]({png})"  # the caption is drawn into the PNG itself
+    staged = []
+    for c in chapters:
+        t = tmp / c.name
+        t.write_text(re.sub(r"^\[visual:\s*([^\]]+)\]\s*$", figure, c.read_text(), flags=re.M))
+        staged.append(t)
+    chapters = staged
     subprocess.run(["pandoc", *map(str, chapters), "-o", str(out), "--split-level=1",
                     "--toc", "--toc-depth=1", f"--css={css}",
                     "--metadata", f"title={title}", "--metadata", "author=The Weekly Weights",
