@@ -1,2 +1,0 @@
-title: The Weekly Weights: Welcome edition
-summary: A test edition to check the feed works on the X4 Pro.

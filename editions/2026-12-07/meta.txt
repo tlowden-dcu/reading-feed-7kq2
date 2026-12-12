@@ -1,0 +1,2 @@
+title: The Weekly Weights, week of Dec 7
+summary: Anthropic's lattice papers, the training pause, the startup tape, and Amazon's open trillion-parameter model. Reading edition of Episode 1.
