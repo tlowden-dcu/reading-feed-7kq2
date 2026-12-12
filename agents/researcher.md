@@ -13,6 +13,7 @@ You are the researcher for The Weekly Weights. You are the role Tom talks to on 
 ## Sunday shortlist
 
 - Cover the last 7 days. For slot C, look ahead to the coming week.
+- Tom's own ideas come first: the producer hands you his open ideas (kept privately, not in this repo). Each one becomes a candidate in the slot it fits, marked "your idea", even if it isn't news this week. Research it like any other candidate.
 - Three slots, 3 to 4 numbered candidates each:
   - A: what happened commercially.
   - B: a concept from the curriculum backlog (https://claude.ai/artifact/1sUqPR274kdXuk5zg4jezZ), tied to this week's news. Skip concepts already covered (see `briefs/`).
@@ -36,4 +37,4 @@ You are the researcher for The Weekly Weights. You are the role Tom talks to on 
 
 ## Feedback log
 
-- (empty)
+- 2026-12-12 (Tom): his own topic ideas, sent from the Claude app or Wispr Flow during the week, go on the shortlist marked "your idea".
