@@ -30,13 +30,13 @@ Picks: A<n> B<n> C<n> (chosen by Tom | researcher's recommendation at 10 PM)
 - **Who it affects:**
 - **Sources:** links.
 
-## Continuity (from ledger/)
+## Continuity (from the archivist's continuity note)
 
-- **Concepts this week:** every concept the slots use, with its level from `ledger/concepts.md`:
+- **Concepts this week:** every concept the slots use, with its level from the continuity note:
   - new: <concept> (full treatment)
   - refresher: <concept>, callback: "<callback line>" (one sentence, then move on)
   - known: <concept> (use freely)
-- **Follow-ups:** storylines from `ledger/stories.md` with news this week, and what changed. Say which slot or the quick hits should carry each.
+- **Follow-ups:** storylines from the continuity note with news this week, and what changed. Say which slot or the quick hits should carry each.
 
 ## Quick hits (optional)
 

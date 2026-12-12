@@ -1,6 +1,6 @@
 # Ledger: what the show has already covered
 
-The show's memory from week to week. The researcher reads it every Sunday and updates it after each run. The editor and the writer can read it but don't change it.
+The show's memory from week to week. The archivist (`agents/archivist.md`) owns it: it writes a continuity note from it before research and updates it after each run from what was actually delivered. Other roles don't change it.
 
 - `concepts.md`: every concept taught, and how well the listener should know it by now.
 - `stories.md`: storylines and companies still in motion, to follow up on.
