@@ -40,7 +40,7 @@ post: ...
 Spoken text in paragraphs, with [step] lines.
 ```
 
-Then run `python3 scripts/build_clips.py . https://tlowden-dcu.github.io/reading-feed-7kq2`. It narrates with the podcast's voice, draws the visual's title and diagram, word-by-word captions and a progress bar, writes the MP4s and refreshes `clips/index.html`. Check each clip's length in the output: rewrite any that run over 60 seconds.
+Then run `pip install -q kokoro-onnx soundfile pillow` and `python3 scripts/build_clips.py . https://tlowden-dcu.github.io/reading-feed-7kq2`. It narrates with the podcast's voice, draws the visual's title and diagram, word-by-word captions and a progress bar, writes the MP4s and refreshes `clips/index.html`. Check each clip's length in the output: rewrite any that run over 60 seconds.
 
 ## Continuity
 
