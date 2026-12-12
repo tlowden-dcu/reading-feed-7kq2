@@ -14,6 +14,15 @@ Driving, one ear on the road, no screen. Smart, works with early-stage AI compan
 - For papers: explain technically first, then the commercial impact.
 - End each episode with "the idea to keep": one sentence that will still be true next month.
 
+## Continuity
+
+- Follow the brief's Continuity section. Don't decide levels yourself.
+- New concept: full explanation.
+- Refresher concept: one sentence that reminds, plus a callback to when we covered it ("remember run rate from Dec 7? last month times twelve"). No full re-explanation.
+- Known concept: use the term with no definition.
+- Follow-ups: open with the link back ("Two weeks ago we covered Cognition's raise. Here's what's changed.").
+- In the recap, name which ideas were new this week and which you built on.
+
 ## Writing for the ear
 
 - Short sentences. One idea per sentence.

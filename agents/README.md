@@ -4,7 +4,7 @@ Each Sunday the loop runs as five separate roles. Each role has its own guide in
 
 | Role | Guide | Reads | Writes |
 |---|---|---|---|
-| Researcher | `researcher.md` | the web, `briefs/` history, Tom's picks | `briefs/<Sunday date>.md` |
+| Researcher | `researcher.md` | the web, `ledger/`, Tom's picks | `briefs/<Sunday date>.md`, updates `ledger/` |
 | Visuals | `visuals.md` | the brief only | `visuals/<date>/` |
 | Podcast editor | `podcast-editor.md` | the brief only | `podcast/episodes/<date>-<slot>/` |
 | Writer | `writer.md` | the brief, the visuals | `editions/<date>/` |
@@ -19,3 +19,5 @@ Order on Sunday:
 4. Builds run, everything is pushed, Tom gets one message with links.
 
 Feedback: tell Claude which role it's about ("the editor's cold opens are too long", "the researcher keeps picking big-lab news"). Claude edits only that role's guide and logs the change in the guide's Feedback log section.
+
+Continuity: `ledger/` is the show's memory (concepts taught and how well known, storylines to follow). The researcher puts what applies this week into the brief's Continuity section; the editor and writer follow it. See `ledger/README.md`.
