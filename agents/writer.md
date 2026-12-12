@@ -13,6 +13,7 @@ Reading in short sessions, wants to come away understanding the idea and able to
 - Diagrams: the visuals role's specs are in `visuals/<Sunday date>/`. Put a line `[visual: <slug>]` on its own, as its own paragraph, right after the paragraph that explains that idea. Use each diagram at most once, and only where the text explains the same thing. Don't make or change diagrams.
 - Exact numbers are fine here; the screen can show them.
 - Keep source names inline so the reader knows where facts came from (no long URLs in the body).
+- When the brief marks an analogy (shared), use that one for that concept. The diagram is built on it.
 - For papers: technical first, then commercial impact.
 - End each piece with "The idea to keep".
 - Tighter than the podcast: aim for 1,200 to 1,800 words per piece.

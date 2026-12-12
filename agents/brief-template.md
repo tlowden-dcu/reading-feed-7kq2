@@ -17,7 +17,7 @@ Picks: A<n> B<n> C<n> (chosen by Tom | researcher's recommendation at 10 PM)
 - **Curriculum entry:** which backlog concept this is.
 - **Why this week:** the news story that makes it timely.
 - **Explanation in plain words:** how it works, no math.
-- **Analogy candidates:** one or two.
+- **Analogy candidates:** one or two. Mark one (shared): the podcast, edition, clips and diagrams all use it, so the listener meets one picture everywhere.
 - **Misconceptions:** what people usually get wrong.
 - **How to use it when judging a company:** questions it lets you ask.
 - **Sources:** links.

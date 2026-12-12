@@ -1,5 +1,5 @@
 title: Why a trillion-parameter model is cheap
 tag: AI concept in 60 seconds
-caption: Ergo wakes up 8 of 256 experts per word, so only about 55 billion of its 1.1 trillion parameters work at once.
+caption: Like hospital triage: each word goes to 8 of 256 experts, so only about 5% of the model works.
 type: flow
-steps: A word comes in | Router picks 8 of 256 experts | Only about 5% of the model does the work
+steps: A patient walks in (a word) | Triage sends them to 8 of 256 specialists (the router) | The other 248 rest: only about 5% of the model works

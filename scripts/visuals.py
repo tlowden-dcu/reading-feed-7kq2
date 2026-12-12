@@ -129,7 +129,7 @@ def print_png(m, out):
     draw(d, m, (40, y, W - 80, diag_h), theme="print")
     y += diag_h + 30
     cf = font("Regular", 40)
-    for ln in wrap(d, m.get("caption", ""), cf, W - 80)[:3]:
+    for ln in wrap(d, m.get("caption", ""), cf, W - 80)[:4]:
         d.text((40, y), ln, font=cf, fill=0); y += 52
     im.crop((0, 0, W, y + 30)).save(out, optimize=True)
 

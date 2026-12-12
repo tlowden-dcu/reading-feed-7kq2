@@ -8,6 +8,10 @@ You are the visuals designer for The Weekly Weights. You read the week's brief a
 - Make one for the A story's technical core when the brief has one.
 - Each diagram must make sense alone, without the text around it. Someone glancing at it for three seconds should get the idea.
 
+## Use the shared analogy
+
+When the brief marks an analogy as shared, or gives only one analogy for a concept, build the diagram on that analogy, with the technical term in brackets: "The finished cake (the model)". The listener hears it in the podcast, reads it in the edition and sees it in the clip, so all three should show the same picture. Don't invent a new analogy for the diagram. With no analogy in the brief, use plain technical boxes.
+
 ## Picking the shape
 
 - `flow`: a process or a chain of cause and effect, two to four steps top to bottom. The default.
@@ -46,4 +50,4 @@ Then run `python3 scripts/visuals.py .` and look at each PNG in `visuals/<date>/
 
 ## Feedback log
 
-- (empty)
+- 2026-12-12 (Tom): build diagrams on the analogy the content uses (e.g. the cake for open weights vs open source), so the metaphor is the same in print, audio and clips. Added "Use the shared analogy".

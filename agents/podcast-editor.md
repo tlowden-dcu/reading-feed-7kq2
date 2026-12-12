@@ -30,6 +30,7 @@ Driving, one ear on the road, no screen. Smart, works with early-stage AI compan
 - Spell acronyms and odd names the way they're said: "G-P-T six point two", "M-L Kem", "re-Invent".
 - No tables, lists, links, parentheses or stage directions in the spoken text.
 - Analogies over jargon. Define a term the first time you use it.
+- When the brief marks an analogy (shared), use that one for that concept. The diagram is built on it.
 
 ## Files
 

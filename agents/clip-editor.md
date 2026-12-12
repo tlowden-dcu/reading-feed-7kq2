@@ -13,6 +13,7 @@ Scrolling on a phone, sound on or off, deciding in two seconds whether to stay. 
 - One clip per concept the brief teaches, each built on one of the visuals role's diagrams. Prefer the concept with the best analogy or the most surprising number.
 - Usually: the B slot's concept, plus the technical idea from the A story. Add a third only if the brief has a strong one.
 - Skip anything the brief marks as unconfirmed.
+- When the brief marks an analogy (shared), use that one for that concept. The diagram is built on it.
 
 ## Clip shape (about 90 to 140 spoken words, which is 35 to 55 seconds)
 
