@@ -6,7 +6,7 @@
 <atom:link href="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast.xml" rel="self" type="application/rss+xml"/>
 <description>A private weekly AI briefing for the morning commute: what happened, the idea underneath it, and what it means commercially.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 11 Dec 2026 15:55:42 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 14:19:42 +0000</lastBuildDate>
 <itunes:author>Claude for Tom</itunes:author>
 <itunes:image href="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/cover.png"/>
 <itunes:category text="Technology"/>
@@ -14,6 +14,36 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Reservation books and counter space: Oracle and Micron test the AI build-out</title>
+<description>Oracle reports Monday and Micron Thursday. What a 660 billion dollar backlog and high-bandwidth memory tell us about whether the AI build-out can keep paying its bills.</description>
+<itunes:summary>Oracle reports Monday and Micron Thursday. What a 660 billion dollar backlog and high-bandwidth memory tell us about whether the AI build-out can keep paying its bills.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-13-3-week-ahead</guid>
+<pubDate>Sun, 13 Dec 2026 23:02:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-13-3-week-ahead.mp3" length="7352573" type="audio/mpeg"/>
+<itunes:duration>00:15:19</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>The tripwire: when AI starts speeding up AI research</title>
+<description>Anthropic says its unreleased Model 7 crosses its threshold for automated AI research. We explain capability thresholds, safety frameworks and recursive self-improvement, and what the risk update does and doesn&#x27;t mean.</description>
+<itunes:summary>Anthropic says its unreleased Model 7 crosses its threshold for automated AI research. We explain capability thresholds, safety frameworks and recursive self-improvement, and what the risk update does and doesn&#x27;t mean.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-13-2-concepts</guid>
+<pubDate>Sun, 13 Dec 2026 23:01:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-13-2-concepts.mp3" length="7051015" type="audio/mpeg"/>
+<itunes:duration>00:14:41</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Search for robots, and the price of a finished job</title>
+<description>Exa raises 500 million dollars at a 7 billion dollar valuation to build search for AI agents, and OpenAI&#x27;s GPT-6.3 Astra shifts the model fight from price per token to cost per finished task.</description>
+<itunes:summary>Exa raises 500 million dollars at a 7 billion dollar valuation to build search for AI agents, and OpenAI&#x27;s GPT-6.3 Astra shifts the model fight from price per token to cost per finished task.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-13-1-commercial</guid>
+<pubDate>Sun, 13 Dec 2026 23:00:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-13-1-commercial.mp3" length="8538950" type="audio/mpeg"/>
+<itunes:duration>00:17:47</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Episode 1: AI cracks at the new internet locks, Anthropic&#x27;s pause, and the startup tape</title>
 <description>Week of Dec 7, 2026. Anthropic&#x27;s lattice cryptography papers, technically and commercially. Then pretraining versus post-training, run rates and net dollar retention, and open weights with mixture of experts.</description>

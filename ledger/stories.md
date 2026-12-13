@@ -4,17 +4,21 @@ Ongoing stories and companies. Each entry: what we said, what to check next, and
 
 ## Open
 
-- **Anthropic training pause** (Dec 7). Next model's pretraining delayed from November to January, may extend. Check: does it restart in January? Did Congress act on testing rules? OpenAI and DeepMind brake proposals.
-- **Post-quantum lattice papers** (Dec 7). Anthropic's attack is faster only at huge sizes. Check: responses from NIST and cryptographers, any follow-up papers.
-- **OpenAI revenue flat** (Dec 7). Run rate stalled for a month. Check: next revenue reports.
-- **Cognition** (Dec 7). $3B+ raise at $78B; run rate $900M (Sept) to $1.4B+. Check: next run-rate figure, Devin launches.
-- **Baseten** (Dec 7). $3B at $30B; net dollar retention above 400%. Check: revenue disclosures, competitors.
-- **Amazon open-weights trillion-parameter model** (Dec 7). License needs a deal above $20M revenue. Check: adoption, benchmarks.
-- **Nvidia** (Dec 7). Smuggling testimony; missed-filing warning, deadline Dec 9. Check: did it file? Any restatement?
-- **EU proceedings against OpenAI and Anthropic** (Dec 7). Bloomberg says possible this month. Check.
-- **Data center grid-cost rules** (Dec 7). New law gives the energy regulator 90 days (to about early March). Check: the draft rule.
-- **AI coding tools market** (Dec 7). Menlo: about $34B this year, Claude Code and Codex about 70%.
+- **Anthropic training pause and Model 7 risk update** (Dec 7; updated Dec 13, slot B). Dec 7: next model's pretraining delayed from November to January, may extend. Dec 13: we said the Dec 10 Risk Report update explains it: unreleased Model 7 crosses the "automated R&D in key domains" threshold (central estimate 2.17x faster progress, range 1.74x to 2.67x, as reported by TNW); catastrophic risk from automated research moved low to uncertain, mainly over weight security; misalignment very low to low. Responses: pretraining delayed until January, possibly longer; restricted clusters; written risk assessments signed off by the Responsible Scaling Officer; 100+ staff to alignment and security; trial of a 14-day wait. Check: does pretraining restart in January? Any further risk report or Model 7 release news? Did Congress act on testing rules? OpenAI and DeepMind brake proposals (not covered this week).
+- **OpenAI revenue flat** (Dec 7). Run rate stalled for a month. No news Dec 13. Check: next revenue reports.
+- **Cognition** (Dec 7). $3B+ raise at $78B; run rate $900M (Sept) to $1.4B+. Dec 13: named only as an Exa customer (A1). Check: next run-rate figure, Devin launches.
+- **Baseten** (Dec 7). $3B at $30B; net dollar retention above 400%. No news Dec 13. Check: revenue disclosures, competitors.
+- **Amazon open-weights trillion-parameter model** (Dec 7). License needs a deal above $20M revenue. No news Dec 13. Check: adoption, benchmarks.
+- **Nvidia** (Dec 7; updated Dec 13, slot C backdrop). Smuggling testimony; missed-filing warning, deadline Dec 9. Dec 13: we said it filed around Dec 9 to 10, disclosed about $118B in guarantees to partners (including about $105B of credit support for SB Energy's Ohio campus, leased to an OpenAI affiliate), and warned neocloud partners face financing delays; stock fell about 5.5% on Friday Dec 11. The filing question is settled. Check: any restatement, more on the guarantees, neocloud financing, further smuggling testimony.
+- **EU proceedings against OpenAI and Anthropic** (Dec 7; updated Dec 13, slot C quick hit). Bloomberg said possible this month. Dec 13: we said not opened yet; could come in December or slip to January. Check: opened or not.
+- **Data center grid-cost rules** (Dec 7). New law gives the energy regulator 90 days (to about early March). No news Dec 13. Check: the draft rule.
+- **AI coding tools market** (Dec 7). Menlo: about $34B this year, Claude Code and Codex about 70%. No news Dec 13.
+- **Exa** (Dec 13, A1). $500M Series D at $7B (led by Menlo), about 3x the Series C seven months earlier. Menlo says $100M+ ARR (Exa doesn't disclose; about 70x revenue); fewer than 10 ramped sales reps; 1M+ developers and 8,000 companies. Moving into flights, finance, other data and paid vendor data (Connect). Check: independently confirmed revenue, new data products, whether frontier labs' built-in search squeezes it.
+- **OpenAI GPT-6.3 Astra and cost per task** (Dec 13, A2). Released Dec 11, 24 days after GPT-6.2. Same token price ($8 in, $40 out); OpenAI claims $4.40 per Terminal-Bench task versus about $50 for Claude Fable 5.2; Artificial Analysis has Fable narrowly ahead (64.8 to 64.0) but 4.3x to 5.6x pricier per task. Persistent mode works one problem up to 24 hours. Check: independent re-runs of OpenAI's numbers, Anthropic pricing response, next OpenAI release (roughly monthly, so about mid-January), agent-platform share data.
+- **Oracle earnings** (Dec 13, C2). **Known date: Monday Dec 14, after the close (time not confirmed).** Guidance revenue up 30% to 34% (about $20.9B to $21.5B), EPS $1.85 to $1.93. RPO $664B last quarter, only about 13% due within 12 months, concentrated on a few AI customers incl. OpenAI; capex $28.5B last quarter, FCF about -$5.4B, funded by stock and bonds; stock about 60% below its high. Check: RPO growth and concentration, capex and debt, any contract delays, date the AI business turns cash-positive.
+- **Micron earnings** (Dec 13, C1). **Known date: Thursday Dec 17, call 4:30 PM Toronto time.** Guidance revenue $61.5B (plus or minus $1.5B), adjusted gross margin about 86.25% (called the fiscal-2027 low), EPS $38.15. Most 2027 HBM supply priced; 26 take-or-pay agreements; $32B customer commitments. Worry: analyst forecasts of memory prices peaking and falling in 2028. Check: margin guidance, new long-term agreements, order delays, Micron's own capex.
+- **Nscale Monarch campus for Anthropic** (Dec 13, C backdrop and quick hit). Construction paused in West Virginia while Nscale seeks financing, hoped to close Q1 2027; Anthropic had said up to $45B on Nvidia chips there. Followed by a Dec 11 AI selloff (Nasdaq down 3%+). Check: financing closed, construction restarts, other build-out financing delays.
 
 ## Closed
 
-- (none yet)
+- **Post-quantum lattice papers** (Dec 7; closed Dec 13). Anthropic's attack is faster only at huge sizes. Dec 13 (slot C quick hit): a panel of 21 cryptographers says no practical threat; keep migrating and use hybrid encryption. Reopen if NIST responds or a follow-up paper changes the picture.

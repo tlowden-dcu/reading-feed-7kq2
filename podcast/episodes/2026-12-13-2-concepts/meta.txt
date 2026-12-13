@@ -1,0 +1,3 @@
+title: The tripwire: when AI starts speeding up AI research
+summary: Anthropic says its unreleased Model 7 crosses its threshold for automated AI research. We explain capability thresholds, safety frameworks and recursive self-improvement, and what the risk update does and doesn't mean.
+date: 2026-12-13T23:01:00Z

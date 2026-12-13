@@ -2,13 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/">
 <id>urn:uuid:6155d582-9d37-51da-813c-d9ae0e8a9da6</id>
 <title>Tom's reading feed</title>
-<updated>2026-12-12T11:59:23Z</updated>
+<updated>2026-12-13T14:08:56Z</updated>
 <link rel="self" href="https://tlowden-dcu.github.io/reading-feed-7kq2/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://tlowden-dcu.github.io/reading-feed-7kq2/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <entry>
+<title>The Weekly Weights, week of Dec 13</title>
+<id>urn:uuid:f322f944-e01b-53c3-b41c-ee8871fb76fc</id>
+<updated>2026-12-13T14:08:56Z</updated>
+<summary>Exa raises $500M to build search for AI agents, OpenAI&#x27;s GPT-6.3 Astra makes cost per task the battleground, Anthropic says AI is speeding up its own research, and Oracle and Micron test the AI build-out.</summary>
+<link rel="http://opds-spec.org/acquisition" href="https://tlowden-dcu.github.io/reading-feed-7kq2/epub/2026-12-13.epub" type="application/epub+zip"/>
+</entry>
+<entry>
 <title>The Weekly Weights, week of Dec 7</title>
 <id>urn:uuid:3e0f92eb-34d0-50e0-85aa-807e10c75f15</id>
-<updated>2026-12-12T11:59:23Z</updated>
+<updated>2026-12-13T14:08:56Z</updated>
 <summary>Anthropic&#x27;s lattice papers, the training pause, the startup tape, and Amazon&#x27;s open trillion-parameter model. Reading edition of Episode 1.</summary>
 <link rel="http://opds-spec.org/acquisition" href="https://tlowden-dcu.github.io/reading-feed-7kq2/epub/2026-12-07.epub" type="application/epub+zip"/>
 </entry>

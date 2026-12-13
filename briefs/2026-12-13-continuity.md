@@ -61,4 +61,18 @@ No storyline has a known date in the week of Dec 13 to 19. One date has passed s
 
 ## Changelog
 
-- (to be filled in after the last pass)
+Last pass by the archivist, from what was delivered (three podcast scripts, four edition files, three clips), not from the plan.
+
+**Concepts added (9, all at refresher, reinforced 0):** search for agents / embeddings (A1); cost per task vs price per token (A2); persistent mode / long-running agents (A2); benchmarks and lab-reported scores (A2); capability thresholds and safety frameworks (B); automated AI R&D / recursive self-improvement (B); RPO / backlog (C2 Oracle); HBM (C1 Micron); take-or-pay contracts (C1 Micron). Persistent mode and benchmarks were planned as short treatments but each got its own section in the podcast and edition, so they count as taught. Take-or-pay got only a one-line definition, as planned, but was defined in the podcast, edition and glossary, so it was added.
+
+**Concepts reinforced (+1 each, now 1 of 3):** run rate (A1, via ARR); tokens (A2); weights (B); pretraining vs post-training (B); gross margin (C1, adapted for a chipmaker); crypto-agility / hybrid encryption (C quick hit on the lattice follow-up; not in the brief's plan, but used with its callback). None reached known.
+
+**Not added; note for next week:** defined in a line or mentioned in passing, not planned as new: ARR (only as run rate's cousin), product-led growth, misalignment, capex and free cash flow, vector database, neocloud, cached input. Usage-based revenue came up in passing (search billed by usage) without its callback, so it was not counted.
+
+**Storylines added (5):** Exa; OpenAI GPT-6.3 Astra and cost per task; Oracle earnings (Mon Dec 14); Micron earnings (Thu Dec 17); Nscale Monarch campus for Anthropic.
+
+**Storylines updated (4):** Anthropic training pause, now merged with the Model 7 risk update; Nvidia (filed around Dec 9 to 10, so the filing question is settled; guarantees and neocloud financing now the thread); EU proceedings (not opened yet); Cognition (named as an Exa customer). OpenAI revenue, Baseten, the Amazon model, grid-cost rules and the AI coding tools market are marked "no news Dec 13".
+
+**Storylines closed (1):** post-quantum lattice papers (21 cryptographers say no practical threat; reopen if NIST responds or a follow-up paper changes the picture).
+
+**Overrides:** none from Tom this week.

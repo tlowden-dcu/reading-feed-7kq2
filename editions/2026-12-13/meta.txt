@@ -1,0 +1,2 @@
+title: The Weekly Weights, week of Dec 13
+summary: Exa raises $500M to build search for AI agents, OpenAI's GPT-6.3 Astra makes cost per task the battleground, Anthropic says AI is speeding up its own research, and Oracle and Micron test the AI build-out.
