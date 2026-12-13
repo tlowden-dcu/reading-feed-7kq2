@@ -40,6 +40,8 @@ You do the fact check through a subagent because you did the research: you know 
 
 Write `briefs/<date>-report.md` as you go: each gate's result, every send-back and why, what was held back, and how long the run took. Commit it with everything else.
 
+The report's last line, once everything is pushed, is exactly `Status: published`. The scheduled run uses that line to skip a week that is already done, so write it only after the final push succeeds.
+
 In Tom's Sunday message, add one line on checks: "All checks passed", or what was sent back and fixed, or what was held back and why. Don't paste the report.
 
 ## What you never do
@@ -55,4 +57,4 @@ In Tom's Sunday message, add one line on checks: "All checks passed", or what wa
 
 ## Feedback log
 
-- (empty)
+- 2026-12-13 (Tom): a stray early run started in a session with no repo or memory access and posted a second shortlist. Added the `Status: published` marker; the scheduled task now preflights access and skips finished weeks.
