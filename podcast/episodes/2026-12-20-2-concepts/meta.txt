@@ -1,0 +1,3 @@
+title: Interpretability: a flashlight in a dark warehouse
+summary: What it means to read the inside of an AI model, the three ways researchers are trying, and what they found, from a model planning a rhyme to one that only tried blackmail when it stopped believing it was being tested.
+date: 2026-12-20T23:01:00Z

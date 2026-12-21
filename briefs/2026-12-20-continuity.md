@@ -86,4 +86,39 @@ None are recorded in the ledger since Dec 13. If Tom said "re-teach X" or "I've 
 
 ## Changelog
 
-(To be filled in at the last pass.)
+Last pass, written by the archivist on 2026-12-21 from what shipped: the brief, the three podcast scripts, the four edition pieces and the three clips.
+
+**Concepts added (new → refresher, reinforced 0):**
+- Interpretability (B): "a flashlight in a dark warehouse, not an overhead lamp"
+- Activations (B, and A1): "the dark middle between question and answer"
+- Activation probes / runtime monitors (A1 and B, plus a clip): "the motion sensor bolted to one aisle, from Goodfire's probes"
+- Free cash flow (A2, plus a clip). The brief planned a one-liner, but it shipped with a definition, the dining-room analogy and a clip, so it counts as taught: "the restaurant paying for the new dining room before the guests arrive, from Oracle"
+- General-purpose AI with systemic risk / AI Act testing exclusion (C): "the building inspector kept off the construction site"
+
+**Concepts reinforced (+1 each, logged once per week however many slots used them):**
+- Weights 1 → 2 (A1, B)
+- Gross margin (AI) 1 → 2 (A2 Micron)
+- Tokens 1 → 2 (B, a one-line refresher in the podcast only; not planned in the brief)
+- Run rate 1 → 2 (C quick hit Databricks, edition only)
+- Open weights vs open source 0 → 1 (A1)
+- RPO / backlog 0 → 1 (A2 Oracle)
+- HBM 0 → 1 (A2 Micron)
+- Capability thresholds and safety frameworks 0 → 1 (B, C)
+
+None reached known. Nearest (2 of 3): weights, gross margin, tokens, run rate.
+
+**Planned but not used:** take-or-pay contracts (the brief said "only if used"; it wasn't). Stays at 0.
+
+**Not counted, for next week:**
+- Pretraining vs post-training: mentioned only as story status ("pretraining still due in January"), with no refresher. Stays at 1.
+- Benchmarks and lab-reported scores: the idea ran through the week (SWE-bench was named, and the concepts episode said self-reported numbers aren't wrong, just "unproven"), but there was no callback. Stays at 0. An easy callback next time.
+- Mixture of experts: implied in the Thinking Machines quick hit ("410B total, about 11.6B active at once", edition only) but not named. Stays at 0.
+- Terms glossed in one sentence and not added as concepts: features / mechanistic interpretability (folded into interpretability), red-teaming, jailbreaks, hallucinations, test awareness, capex, DRAM vs NAND. Test awareness and red-teaming / jailbreaks could become their own concepts if they come back.
+
+**Storylines:**
+- Opened: Goodfire; US states' lawsuit to halt frontier training; Databricks; Perplexity; Thinking Machines Inkling Interaction.
+- Updated: EU proceedings (slot C main story; still unopened); Oracle, renamed "Oracle backlog and cash burn" (earnings date passed; the backlog drop is unexplained; FCF -$24.4B); Micron, renamed "Micron: HBM sold out, demand warning" (earnings date passed); Anthropic training pause / Model 7 (B link-back, no new news); Nscale (linked to Micron's financing warning, no new news); Cognition (Zellic purchase, headline only); Nvidia (Perplexity investor only).
+- Marked "no news Dec 20": OpenAI revenue, Baseten, Amazon model, grid-cost rules, AI coding tools, Exa, GPT-6.3 Astra.
+- Closed: none. The two dated items (Oracle Dec 14, Micron Dec 17) are done, but both storylines stay open with new checks.
+
+**Tom's overrides:** none received.

@@ -6,7 +6,7 @@
 <atom:link href="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast.xml" rel="self" type="application/rss+xml"/>
 <description>A private weekly AI briefing for the morning commute: what happened, the idea underneath it, and what it means commercially.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 13 Dec 2026 14:19:42 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:21:46 +0000</lastBuildDate>
 <itunes:author>Claude for Tom</itunes:author>
 <itunes:image href="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/cover.png"/>
 <itunes:category text="Technology"/>
@@ -14,6 +14,36 @@
 <itunes:type>episodic</itunes:type>
 <itunes:block>Yes</itunes:block>
 <podcast:locked>yes</podcast:locked>
+<item>
+<title>Will Europe test its power over OpenAI and Anthropic?</title>
+<description>The European Commission may open AI Act proceedings over last summer&#x27;s testing incidents, but the law excludes testing, so the real question is whether a fire on the building site that spreads to the street counts.</description>
+<itunes:summary>The European Commission may open AI Act proceedings over last summer&#x27;s testing incidents, but the law excludes testing, so the real question is whether a fire on the building site that spreads to the street counts.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-20-3-week-ahead</guid>
+<pubDate>Sun, 20 Dec 2026 23:02:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-20-3-week-ahead.mp3" length="7082780" type="audio/mpeg"/>
+<itunes:duration>00:14:45</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Interpretability: a flashlight in a dark warehouse</title>
+<description>What it means to read the inside of an AI model, the three ways researchers are trying, and what they found, from a model planning a rhyme to one that only tried blackmail when it stopped believing it was being tested.</description>
+<itunes:summary>What it means to read the inside of an AI model, the three ways researchers are trying, and what they found, from a model planning a rhyme to one that only tried blackmail when it stopped believing it was being tested.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-20-2-concepts</guid>
+<pubDate>Sun, 20 Dec 2026 23:01:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-20-2-concepts.mp3" length="7547759" type="audio/mpeg"/>
+<itunes:duration>00:15:43</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
+<item>
+<title>Paying to see inside AI, and the build-out&#x27;s report card</title>
+<description>Goodfire raises 200 million dollars at about a 2.1 billion dollar valuation to read what happens inside AI models, and Oracle and Micron both beat expectations while showing strain in cash, backlog and financing.</description>
+<itunes:summary>Goodfire raises 200 million dollars at about a 2.1 billion dollar valuation to read what happens inside AI models, and Oracle and Micron both beat expectations while showing strain in cash, backlog and financing.</itunes:summary>
+<guid isPermaLink="false">https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/2026-12-20-1-commercial</guid>
+<pubDate>Sun, 20 Dec 2026 23:00:00 +0000</pubDate>
+<enclosure url="https://tlowden-dcu.github.io/reading-feed-7kq2/podcast/audio/2026-12-20-1-commercial.mp3" length="9229000" type="audio/mpeg"/>
+<itunes:duration>00:19:13</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+</item>
 <item>
 <title>Reservation books and counter space: Oracle and Micron test the AI build-out</title>
 <description>Oracle reports Monday and Micron Thursday. What a 660 billion dollar backlog and high-bandwidth memory tell us about whether the AI build-out can keep paying its bills.</description>
